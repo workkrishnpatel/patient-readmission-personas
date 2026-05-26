@@ -73,7 +73,6 @@ The analytical core evaluates the historical **Diabetes 130-US Hospitals for Yea
 
 
 
-```
                 ┌────────────────────────────────────────┐
                 │       Diabetic Dataset Features        │
                 └────────────────────────────────────────┘
